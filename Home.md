@@ -65,11 +65,17 @@ Animation-iteration-count:infinite est nombre de fois que joue l'animationpour t
 Animation-direction:normal;reverse;alternate;alternate-reverse permet de gérer la direction de l'animation 
 
 Pour gérer la vitesse de l'animation
+
 Ajouter animation-timing-function:ease par défaut
+
 				linear la vitesse reste la même
+
 				ease-in la vitesse est ralenti au début
+
 				ease-out la vitesse est ralenti à la fin
+
 				ease-in-out la vitesse est ralenti au début et à la fin
+
 				cubic-bezier(n,n,n,n) gérer la vitesse soi-même
 
 
